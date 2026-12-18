@@ -1,11 +1,11 @@
 ---
 title: "Introducing Custom Security Attributes in Entra"
-date: 2026-11-21T00:00:00Z
+date: 2026-12-08T00:00:00Z
 published: true
 ---
 Introducing Custom Security Attributes in Entra
 ----------------------------------------------
-At the time of writing it's only 4 and a half weeks till Christmas, and all the children are asking Santa for the ability to save business attributes to their Entra Objects. You can tell them from me their letter to santa is wasted, because thanks to the magic of Custom Security Attributes you can not only assign that data to your Entra Objects already, you can also enforce fine-grained control over access to Azure resources through Attribute-Based Access Control (ABAC). A bona fide Christmas cracker!
+At the time of writing it's only a week till Christmas, and all the children have asked Santa for the ability to save business attributes to their Entra Objects. You can tell them from me their letter to santa is wasted, because thanks to the magic of Custom Security Attributes you can not only assign that data to your Entra Objects already, you can also enforce fine-grained control over access to Azure resources through Attribute-Based Access Control (ABAC). A bona fide Christmas cracker!
 
 So what are Custom Security Attributes anyway?
 ---------------------------------------------
